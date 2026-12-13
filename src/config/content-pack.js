@@ -19,12 +19,12 @@
 
   // Exact 6 photos x 5.5s = 33.0s (7.0s -> 40.0s: 1.35s drone morph + 4.15s full-clarity hold)
   var PHOTO_CAPTIONS = Object.freeze([
-    Object.freeze({ key: 'photo_06', file: 'photo_06_enhanced_2x.png', role: 'solo',   caption: 'A smile that makes everything brighter. \u2764\uFE0F',                                      startSec: 7.0,  endSec: 12.5 }),
-    Object.freeze({ key: 'photo_07', file: 'photo_07_enhanced_2x.png', role: 'solo',   caption: 'Simply beautiful, just the way you are. \uD83D\uDC97',                                     startSec: 12.5, endSec: 18.0 }),
-    Object.freeze({ key: 'photo_08', file: 'photo_08_enhanced_2x.png', role: 'solo',   caption: 'Never lose that little spark of yours. \u2728',                                            startSec: 18.0, endSec: 23.5 }),
-    Object.freeze({ key: 'photo_10', file: 'photo_10_enhanced_2x.png', role: 'solo',   caption: 'Some people are just special without even trying. \u2764\uFE0F',                           startSec: 23.5, endSec: 29.0 }),
-    Object.freeze({ key: 'photo_02', file: 'photo_02_enhanced_2x.png', role: 'couple', caption: 'My favourite memories have you in them. \uD83E\uDD79',                                     startSec: 29.0, endSec: 34.5 }),
-    Object.freeze({ key: 'photo_03', file: 'photo_03_enhanced_2x.png', role: 'couple', caption: "And if I had to choose again, I'd choose these moments with you. \u2764\uFE0F",            startSec: 34.5, endSec: 40.0 })
+    Object.freeze({ key: 'photo_06', file: 'photo_06_enhanced_2x.png', role: 'solo',   caption: 'Your smile has a beautiful way of making every moment brighter. \uD83C\uDF37',                          startSec: 7.0,  endSec: 12.5 }),
+    Object.freeze({ key: 'photo_07', file: 'photo_07_enhanced_2x.png', role: 'solo',   caption: 'Simply beautiful, just the way you are. \uD83D\uDC96',                                                 startSec: 12.5, endSec: 18.0 }),
+    Object.freeze({ key: 'photo_08', file: 'photo_08_enhanced_2x.png', role: 'solo',   caption: 'Never lose the little spark that makes you uniquely you. \uD83E\uDD8B',                                startSec: 18.0, endSec: 23.5 }),
+    Object.freeze({ key: 'photo_10', file: 'photo_10_enhanced_2x.png', role: 'solo',   caption: 'Some people are special without even trying, and you are one of them for me. \uD83C\uDF39',            startSec: 23.5, endSec: 29.0 }),
+    Object.freeze({ key: 'photo_02', file: 'photo_02_enhanced_2x.png', role: 'couple', caption: 'The moments that mean the most are the ones with you in them. \uD83E\uDD79',                           startSec: 29.0, endSec: 34.5 }),
+    Object.freeze({ key: 'photo_03', file: 'photo_03_enhanced_2x.png', role: 'couple', caption: 'If I could choose all over again, I would still choose every moment with you. \u267E\uFE0F',           startSec: 34.5, endSec: 40.0 })
   ]);
 
   // Exact 35 user-supplied affectionate nicknames (zero invented additions, zero "Nen poledhu" prefix)
@@ -294,8 +294,8 @@
     QUOTATIONS: QUOTATIONS,
     PERSONAL_LETTER: PERSONAL_LETTER,
     FACE_REGIONS: FACE_REGIONS,
-    FINALE_DISPLAY_TEXT: 'MY LOVE \u2764\uFE0F',
-    FINALE_VECTOR_TEXT: 'MY LOVE \u2665',
+    FINALE_DISPLAY_TEXT: '\uD83D\uDC96\u267E\uFE0F\uD83E\uDDFFMY LOVE\uD83E\uDDFF\u267E\uFE0F\uD83D\uDC96',
+    FINALE_VECTOR_TEXT: 'MY LOVE',
     getActiveCaption: getActiveCaption,
     getActivePhotoKey: getActivePhotoKey,
     getActiveQuotation: getActiveQuotation,
